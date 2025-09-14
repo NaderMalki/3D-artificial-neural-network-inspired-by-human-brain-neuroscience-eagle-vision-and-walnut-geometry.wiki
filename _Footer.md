@@ -1,0 +1,1 @@
+The neural network with two-hemisphere 3D processing was inspired by the neuroscience of the human brain and was designed by Iranian inventor Nader Maleki.
