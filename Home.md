@@ -1,0 +1,7 @@
+Title of the invention: Artificial Intelligence Neural Network with 3D and Bihemispheric Processing
+Inventor: Nader Malaki
+Invention Application Registration Number in Iran: 140450140003002031, 9th Khordad, 14004
+International Patent Application Registration:
+PCT/IR2025/050026
+The artificial intelligence bihemispheric neural network is inspired by the neuroscience of the human brain in processing patterns in the thalamus and two hemispheres with separate and coordinated processing, and is used using different methods and mechanisms such as signal processing modulation, attention mechanism in the first pre-processing layer, and plays a fundamental role in simulating the corpus callosum of the brain in the neural network, which plays the role of connecting the connections between the two hemispheres.
+The two hemispheres share and process complex patterns in a separate and coordinated manner. This network processes complex patterns with high interpretability, optimal energy consumption, and higher learning speed. Piezoelectric memory sensors have been added to this system for use in robotics, as well as flexible circuits that are deformed under magnetic field and environmental conditions and are managed by the programming control module, artificial intelligence management. Carbon nanotubes and nanoscale transistors are used in the manufacture of new generation artificial intelligence chips, and this invention has applications in various sectors: industry, agriculture, medicine, self-driving cars, and robotics.
